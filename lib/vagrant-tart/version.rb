@@ -4,6 +4,6 @@ module VagrantPlugins
   # Top level module for the Tart provider plugin.
   module Tart
     # Current version of the Tart provider plugin.
-    VERSION = "1.0.0"
+    VERSION = "1.0.0.pitch1"
   end
 end
